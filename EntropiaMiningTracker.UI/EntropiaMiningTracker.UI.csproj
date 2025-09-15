@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\EntropiaMiningTracker.Core\EntropiaMiningTracker.Core.csproj" />
+    <ProjectReference Include="..\EntropiaMiningTracker.OCR\EntropiaMiningTracker.OCR.csproj" />
+    <ProjectReference Include="..\EntropiaMiningTracker.Database\EntropiaMiningTracker.Database.csproj" />
+    <ProjectReference Include="..\EntropiaMiningTracker.Maps\EntropiaMiningTracker.Maps.csproj" />
+    <ProjectReference Include="..\EntropiaMiningTracker.Windows\EntropiaMiningTracker.Windows.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+</Project>

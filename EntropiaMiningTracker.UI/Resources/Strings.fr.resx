@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="StartMining" xml:space="preserve">
+    <value>Démarrer le minage</value>
+  </data>
+  <data name="StopMining" xml:space="preserve">
+    <value>Arrêter le minage</value>
+  </data>
+  <data name="MiningStatus" xml:space="preserve">
+    <value>Statut du minage</value>
+  </data>
+  <data name="Claim" xml:space="preserve">
+    <value>Claim</value>
+  </data>
+  <data name="Tool" xml:space="preserve">
+    <value>Outil</value>
+  </data>
+  <data name="Duration" xml:space="preserve">
+    <value>Durée</value>
+  </data>
+  <data name="PED_Per_Hour" xml:space="preserve">
+    <value>PED/Heure</value>
+  </data>
+  <data name="Total_PED" xml:space="preserve">
+    <value>PED Total</value>
+  </data>
+  <data name="Position" xml:space="preserve">
+    <value>Position</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Paramètres</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Langue</value>
+  </data>
+  <data name="Theme" xml:space="preserve">
+    <value>Thème</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Enregistrer</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Annuler</value>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>Erreur</value>
+  </data>
+  <data name="Success" xml:space="preserve">
+    <value>Succès</value>
+  </data>
+  <data name="Warning" xml:space="preserve">
+    <value>Avertissement</value>
+  </data>
+  <data name="MiningSessionStarted" xml:space="preserve">
+    <value>Session de minage démarrée</value>
+  </data>
+  <data name="MiningSessionStopped" xml:space="preserve">
+    <value>Session de minage arrêtée</value>
+  </data>
+  <data name="SettingsSaved" xml:space="preserve">
+    <value>Les paramètres ont été enregistrés</value>
+  </data>
+  <data name="Resource" xml:space="preserve">
+    <value>Ressource</value>
+  </data>
+  <data name="Size" xml:space="preserve">
+    <value>Taille</value>
+  </data>
+  <data name="DetectedAt" xml:space="preserve">
+    <value>Détecté le</value>
+  </data>
+  <data name="Verified" xml:space="preserve">
+    <value>Vérifié</value>
+  </data>
+  <data name="Verify" xml:space="preserve">
+    <value>Vérifier</value>
+  </data>
+  <data name="ClaimFound" xml:space="preserve">
+    <value>Nouveau claim trouvé</value>
+  </data>
+  <data name="DateRange" xml:space="preserve">
+    <value>Période</value>
+  </data>
+  <data name="StartDate" xml:space="preserve">
+    <value>Date de début</value>
+  </data>
+  <data name="EndDate" xml:space="preserve">
+    <value>Date de fin</value>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>Actualiser</value>
+  </data>
+  <data name="Frequency" xml:space="preserve">
+    <value>Fréquence</value>
+  </data>
+  <data name="AverageSize" xml:space="preserve">
+    <value>Taille moyenne</value>
+  </data>
+  <data name="TotalSize" xml:space="preserve">
+    <value>Taille totale</value>
+  </data>
+  <data name="TotalClaims" xml:space="preserve">
+    <value>Total des claims</value>
+  </data>
+  <data name="AverageTimeBetweenClaims" xml:space="preserve">
+    <value>Temps moyen entre les claims</value>
+  </data>
+  <data name="ResourceDistribution" xml:space="preserve">
+    <value>Distribution des ressources</value>
+  </data>
+  <data name="SizeDistribution" xml:space="preserve">
+    <value>Distribution des tailles</value>
+  </data>
+</root>
